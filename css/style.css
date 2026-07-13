@@ -1,3 +1,15 @@
 #app-background {
-    background-color: rgb(190, 190, 190);
+    background-color: rgb(236, 233, 233);
+}
+
+#app-header {
+    font-size: 35px;
+}
+
+h2 {
+    font-style: oblique;
+}
+
+div {
+    border: 2px solid
 }
