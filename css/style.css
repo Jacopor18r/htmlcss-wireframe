@@ -11,5 +11,14 @@ h2 {
 }
 
 div {
-    border: 2px solid
+    border: 3px solid
+}
+
+hr {
+    border: 2px solid black;
+}
+
+.card-style {
+    background: rgb(219, 219, 212);
+    height: 180px;
 }
